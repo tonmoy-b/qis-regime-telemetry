@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python & pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Locally cached market data (reproducible via data.py)
+data/*.parquet
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
